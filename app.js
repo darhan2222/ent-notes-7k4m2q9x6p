@@ -144,25 +144,95 @@
   const overlay = $("#sidebarOverlay");
   const menuToggle = $("#menuToggle");
 
-  if (nav) {
-    sections.forEach((section, index) => {
-      const link = document.createElement("a");
-      link.className = "nav-item";
-      link.href = "#" + section.id;
-      link.dataset.navFor = section.id;
-      link.innerHTML =
-        '<span class="nav-num">' +
-        esc(section.dataset.num || String(index).padStart(2, "0")) +
-        '</span><span class="nav-label">' +
-        esc(section.dataset.nav || section.id) +
-        '</span><span class="nav-check" aria-hidden="true">✓</span>';
-      nav.appendChild(link);
+  const navGroups = [
+    { key: "device", label: "Устройство ПК", ids: ["basics", "hardware", "software"] },
+    { key: "network", label: "Сети", ids: ["networks", "equipment", "transmission", "addressing", "osi"] },
+    { key: "security", label: "Безопасность", ids: ["security", "protection"] }
+  ];
+  const navGroupBySection = {};
+  navGroups.forEach((group) => {
+    group.ids.forEach((id) => {
+      navGroupBySection[id] = group;
+    });
+  });
 
-      if (section.id === "start") {
-        const sep = document.createElement("div");
-        sep.className = "nav-sep";
-        nav.appendChild(sep);
+  function buildNavItem(section, index) {
+    const link = document.createElement("a");
+    link.className = "nav-item";
+    link.href = "#" + section.id;
+    link.dataset.navFor = section.id;
+    link.innerHTML =
+      '<span class="nav-num">' +
+      esc(section.dataset.num || String(index).padStart(2, "0")) +
+      '</span><span class="nav-label">' +
+      esc(section.dataset.nav || section.id) +
+      '</span><span class="nav-check" aria-hidden="true">✓</span>';
+    return link;
+  }
+
+  function navSeparator() {
+    const sep = document.createElement("div");
+    sep.className = "nav-sep";
+    return sep;
+  }
+
+  function setGroupOpen(groupEl, open) {
+    if (!groupEl) return;
+    groupEl.classList.toggle("open", open);
+    const toggle = groupEl.querySelector(".nav-group-toggle");
+    if (toggle) toggle.setAttribute("aria-expanded", String(open));
+  }
+
+  if (nav) {
+    const groupEls = {};
+
+    sections.forEach((section, index) => {
+      const group = navGroupBySection[section.id];
+      const link = buildNavItem(section, index);
+
+      if (!group) {
+        if (section.id === "traps") nav.appendChild(navSeparator());
+        nav.appendChild(link);
+        if (section.id === "start") nav.appendChild(navSeparator());
+        return;
       }
+
+      let groupEl = groupEls[group.key];
+      if (!groupEl) {
+        groupEl = document.createElement("div");
+        groupEl.className = "nav-group";
+        groupEl.dataset.group = group.key;
+
+        const toggle = document.createElement("button");
+        toggle.type = "button";
+        toggle.className = "nav-group-toggle";
+        toggle.setAttribute("aria-expanded", "false");
+        toggle.innerHTML =
+          '<span class="nav-group-title">' +
+          esc(group.label) +
+          '</span><span class="nav-caret" aria-hidden="true"></span>';
+
+        const list = document.createElement("div");
+        list.className = "nav-group-items";
+        list.id = "nav-group-" + group.key;
+        toggle.setAttribute("aria-controls", list.id);
+
+        groupEl.appendChild(toggle);
+        groupEl.appendChild(list);
+        nav.appendChild(groupEl);
+        groupEls[group.key] = groupEl;
+      }
+
+      groupEls[group.key].querySelector(".nav-group-items").appendChild(link);
+    });
+
+    nav.addEventListener("click", (event) => {
+      const toggle = event.target.closest(".nav-group-toggle");
+      if (!toggle) return;
+      const groupEl = toggle.closest(".nav-group");
+      const willOpen = !groupEl.classList.contains("open");
+      $$(".nav-group.open", nav).forEach((other) => setGroupOpen(other, false));
+      setGroupOpen(groupEl, willOpen);
     });
   }
 
@@ -182,6 +252,27 @@
       if (active) item.setAttribute("aria-current", "page");
       else item.removeAttribute("aria-current");
     });
+
+    const activeGroup = navGroupBySection[target.id];
+    if (nav) {
+      $$(".nav-group", nav).forEach((groupEl) => {
+        groupEl.classList.toggle(
+          "has-active",
+          !!activeGroup && groupEl.dataset.group === activeGroup.key
+        );
+      });
+      if (activeGroup) {
+        const groupEl = nav.querySelector(
+          '.nav-group[data-group="' + activeGroup.key + '"]'
+        );
+        $$(".nav-group.open", nav).forEach((other) => {
+          if (other !== groupEl) setGroupOpen(other, false);
+        });
+        setGroupOpen(groupEl, true);
+      } else {
+        $$(".nav-group.open", nav).forEach((groupEl) => setGroupOpen(groupEl, false));
+      }
+    }
 
     window.scrollTo({ top: 0, behavior: "auto" });
     closeSidebar();
