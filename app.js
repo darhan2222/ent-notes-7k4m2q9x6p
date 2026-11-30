@@ -145,9 +145,10 @@
   const menuToggle = $("#menuToggle");
 
   const navGroups = [
-    { key: "device", label: "Устройство ПК", ids: ["basics", "hardware", "software"] },
+    { key: "device", label: "Устройство ПК", ids: ["basics", "hardware", "mobile", "software"] },
     { key: "network", label: "Сети", ids: ["networks", "equipment", "transmission", "addressing", "osi"] },
-    { key: "security", label: "Безопасность", ids: ["security", "protection"] }
+    { key: "security", label: "Безопасность", ids: ["security", "protection"] },
+    { key: "modern", label: "Современные технологии", ids: ["ai", "xr", "modeling3d", "vm", "startups", "crowdfunding"] }
   ];
   const navGroupBySection = {};
   navGroups.forEach((group) => {
