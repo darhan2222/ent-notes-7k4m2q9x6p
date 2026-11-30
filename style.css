@@ -1204,6 +1204,20 @@ html[data-theme="light"] .cache-note { color: var(--muted); }
 
 footer.site-footer { margin-top: 34px; padding-top: 18px; border-top: 1px solid var(--line); font-size: 12px; color: var(--faint); display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; }
 
+/* ---------- Figures ---------- */
+.figure {
+  margin: 16px 0 0;
+  padding: 10px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  background: var(--card-2);
+}
+.figure img { display: block; width: 100%; height: auto; border-radius: 9px; }
+.figure figcaption { margin-top: 10px; padding: 0 3px 2px; font-size: 12.5px; line-height: 1.55; color: var(--muted); }
+.figure figcaption b { color: var(--text-soft); }
+.figure-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px; margin-top: 14px; }
+.figure-grid .figure { margin: 0; }
+
 /* ---------- Responsive ---------- */
 
 @media (max-width: 1120px) {

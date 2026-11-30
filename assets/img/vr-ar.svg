@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" role="img" aria-labelledby="t d">
+  <title id="t">VR и AR: главное отличие</title>
+  <desc id="d">VR создаёт новый искусственный мир, в который человек погружается. AR добавляет цифровые объекты поверх реального мира.</desc>
+  <rect x="0" y="0" width="920" height="400" rx="18" fill="#0c1628" stroke="#223258" stroke-width="1.5"/>
+  <text x="28" y="38" fill="#e9eefc" font-family="Segoe UI, system-ui, sans-serif" font-size="19" font-weight="700">VR и AR: главное отличие</text>
+  <text x="28" y="60" fill="#93a1c2" font-family="Segoe UI, system-ui, sans-serif" font-size="12.5">VR заменяет реальность, AR — дополняет её</text>
+
+  <!-- VR panel -->
+  <rect x="30" y="84" width="420" height="286" rx="16" fill="#101a31" stroke="#223258"/>
+  <rect x="52" y="102" width="40" height="24" rx="7" fill="#5eead4" fill-opacity="0.14" stroke="#5eead4" stroke-width="1.2"/>
+  <text x="72" y="119" text-anchor="middle" fill="#5eead4" font-family="Segoe UI, system-ui, sans-serif" font-size="12" font-weight="700">VR</text>
+  <text x="104" y="120" fill="#e9eefc" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="600">Виртуальная реальность</text>
+
+  <circle cx="240" cy="222" r="82" fill="none" stroke="#5eead4" stroke-width="1.4" stroke-dasharray="6 7" stroke-opacity="0.55"/>
+  <g stroke="#5eead4" stroke-opacity="0.28" stroke-width="1.2">
+    <path d="M168 222 L312 222"/>
+    <path d="M240 150 L240 294"/>
+    <path d="M188 170 L292 274"/>
+    <path d="M292 170 L188 274"/>
+  </g>
+  <circle cx="240" cy="212" r="26" fill="#16233d" stroke="#c8d2ea" stroke-width="1.8"/>
+  <rect x="212" y="197" width="56" height="22" rx="7" fill="#818cf8" stroke="#a5b4fc" stroke-width="1.2"/>
+  <circle cx="226" cy="208" r="3" fill="#0c1628"/>
+  <circle cx="254" cy="208" r="3" fill="#0c1628"/>
+  <path d="M222 238 C 222 258, 258 258, 258 238" fill="none" stroke="#c8d2ea" stroke-width="1.8"/>
+  <path d="M206 262 C 216 250, 264 250, 274 262 L 280 286 L 200 286 Z" fill="#16233d" stroke="#c8d2ea" stroke-width="1.6"/>
+  <text x="240" y="330" text-anchor="middle" fill="#5eead4" font-family="Segoe UI, system-ui, sans-serif" font-size="13" font-weight="600">Ты «внутри» нового искусственного мира</text>
+
+  <!-- AR panel -->
+  <rect x="470" y="84" width="420" height="286" rx="16" fill="#101a31" stroke="#223258"/>
+  <rect x="492" y="102" width="40" height="24" rx="7" fill="#818cf8" fill-opacity="0.16" stroke="#818cf8" stroke-width="1.2"/>
+  <text x="512" y="119" text-anchor="middle" fill="#a5b4fc" font-family="Segoe UI, system-ui, sans-serif" font-size="12" font-weight="700">AR</text>
+  <text x="544" y="120" fill="#e9eefc" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="600">Дополненная реальность</text>
+
+  <!-- phone -->
+  <rect x="655" y="158" width="120" height="168" rx="15" fill="#16233d" stroke="#c8d2ea" stroke-width="1.8"/>
+  <rect x="663" y="166" width="104" height="152" rx="10" fill="#0f1828" stroke="#223258"/>
+  <line x1="663" y1="300" x2="767" y2="300" stroke="#5d6b89" stroke-width="1.4"/>
+  <rect x="678" y="272" width="70" height="26" rx="6" fill="#818cf8" fill-opacity="0.22" stroke="#818cf8" stroke-width="1.4"/>
+  <line x1="700" y1="272" x2="700" y2="298" stroke="#818cf8" stroke-width="1"/>
+  <line x1="725" y1="272" x2="725" y2="298" stroke="#818cf8" stroke-width="1"/>
+  <!-- virtual cube -->
+  <g stroke="#5eead4" stroke-width="1.5" fill="#5eead4" fill-opacity="0.16">
+    <polygon points="715,205 737,217 715,229 693,217"/>
+    <polygon points="693,217 693,239 715,251 715,229"/>
+    <polygon points="737,217 737,239 715,251 715,229"/>
+  </g>
+  <path d="M715 258 L715 270" stroke="#5eead4" stroke-width="1.6" stroke-dasharray="3 3"/>
+  <text x="715" y="347" text-anchor="middle" fill="#a5b4fc" font-family="Segoe UI, system-ui, sans-serif" font-size="13" font-weight="600">Цифровые объекты поверх реального мира</text>
+</svg>

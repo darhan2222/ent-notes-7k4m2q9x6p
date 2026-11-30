@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 430" width="920" height="430" role="img" aria-labelledby="t d">
+  <title id="t">Строение биологического нейрона</title>
+  <desc id="d">Дендриты принимают сигнал, тело нейрона с ядром обрабатывает его, аксон передаёт импульс, синапс соединяет нейроны.</desc>
+  <defs>
+    <marker id="arw" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#5eead4"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="920" height="430" rx="18" fill="#0c1628" stroke="#223258" stroke-width="1.5"/>
+  <text x="28" y="38" fill="#e9eefc" font-family="Segoe UI, system-ui, sans-serif" font-size="19" font-weight="700">Биологический нейрон</text>
+  <text x="28" y="60" fill="#93a1c2" font-family="Segoe UI, system-ui, sans-serif" font-size="12.5">Как клетка принимает сигнал, обрабатывает его и передаёт дальше</text>
+
+  <!-- dendrites -->
+  <g stroke="#8fb3ff" stroke-width="2.6" fill="none" stroke-linecap="round">
+    <path d="M248 206 L182 160 L150 146"/>
+    <path d="M182 160 L168 118"/>
+    <path d="M242 224 L166 214 L126 206"/>
+    <path d="M248 250 L176 286 L140 300"/>
+    <path d="M255 268 L204 322 L176 338"/>
+    <path d="M140 300 L126 322"/>
+    <path d="M176 338 L160 358"/>
+  </g>
+  <g fill="#8fb3ff">
+    <circle cx="150" cy="146" r="4"/><circle cx="168" cy="118" r="4"/>
+    <circle cx="126" cy="206" r="4"/><circle cx="140" cy="300" r="4"/>
+    <circle cx="176" cy="338" r="4"/><circle cx="126" cy="322" r="4"/>
+    <circle cx="160" cy="358" r="4"/>
+  </g>
+  <text x="44" y="96" fill="#8fb3ff" font-family="Segoe UI, system-ui, sans-serif" font-size="14" font-weight="700">Дендриты</text>
+  <text x="44" y="113" fill="#93a1c2" font-family="Segoe UI, system-ui, sans-serif" font-size="11.5">принимают сигнал</text>
+
+  <!-- soma -->
+  <circle cx="300" cy="230" r="60" fill="#16233d" stroke="#5eead4" stroke-width="2.2"/>
+  <circle cx="300" cy="230" r="25" fill="#5eead4" fill-opacity="0.16" stroke="#5eead4" stroke-width="1.6"/>
+  <text x="300" y="235" text-anchor="middle" fill="#5eead4" font-family="Segoe UI, system-ui, sans-serif" font-size="12" font-weight="700">ядро</text>
+  <text x="300" y="316" text-anchor="middle" fill="#c8d2ea" font-family="Segoe UI, system-ui, sans-serif" font-size="13" font-weight="600">Тело нейрона (сома)</text>
+  <text x="300" y="333" text-anchor="middle" fill="#93a1c2" font-family="Segoe UI, system-ui, sans-serif" font-size="11.5">суммирует сигналы</text>
+
+  <!-- axon -->
+  <path d="M360 230 C 440 230, 520 230, 600 230" fill="none" stroke="#818cf8" stroke-width="5" stroke-linecap="round"/>
+  <g fill="#1c2a4a" stroke="#818cf8" stroke-width="1.6">
+    <rect x="392" y="221" width="34" height="18" rx="8"/>
+    <rect x="446" y="221" width="34" height="18" rx="8"/>
+    <rect x="500" y="221" width="34" height="18" rx="8"/>
+    <rect x="554" y="221" width="34" height="18" rx="8"/>
+  </g>
+  <text x="470" y="186" text-anchor="middle" fill="#818cf8" font-family="Segoe UI, system-ui, sans-serif" font-size="14" font-weight="700">Аксон</text>
+  <text x="470" y="204" text-anchor="middle" fill="#93a1c2" font-family="Segoe UI, system-ui, sans-serif" font-size="11.5">передаёт импульс от тела клетки</text>
+
+  <!-- terminals -->
+  <g stroke="#818cf8" stroke-width="4" fill="none" stroke-linecap="round">
+    <path d="M600 230 L648 198"/>
+    <path d="M600 230 L648 230"/>
+    <path d="M600 230 L648 262"/>
+  </g>
+  <g fill="#818cf8">
+    <circle cx="650" cy="196" r="6"/><circle cx="650" cy="230" r="6"/><circle cx="650" cy="264" r="6"/>
+  </g>
+
+  <!-- synapse -->
+  <rect x="664" y="196" width="30" height="68" rx="10" fill="#fbbf24" fill-opacity="0.08" stroke="#fbbf24" stroke-width="1.4" stroke-dasharray="5 4"/>
+  <text x="679" y="158" text-anchor="middle" fill="#fbbf24" font-family="Segoe UI, system-ui, sans-serif" font-size="14" font-weight="700">Синапс</text>
+  <text x="679" y="175" text-anchor="middle" fill="#93a1c2" font-family="Segoe UI, system-ui, sans-serif" font-size="11">контакт между нейронами</text>
+  <path d="M679 182 L679 202" stroke="#fbbf24" stroke-width="1.4" stroke-dasharray="4 4"/>
+
+  <!-- next neuron -->
+  <circle cx="760" cy="230" r="46" fill="#16233d" stroke="#5eead4" stroke-width="1.6" stroke-dasharray="6 5"/>
+  <text x="760" y="235" text-anchor="middle" fill="#c8d2ea" font-family="Segoe UI, system-ui, sans-serif" font-size="12">следующий</text>
+  <text x="760" y="252" text-anchor="middle" fill="#c8d2ea" font-family="Segoe UI, system-ui, sans-serif" font-size="12">нейрон</text>
+
+  <!-- signal direction -->
+  <path d="M392 372 L560 372" stroke="#5eead4" stroke-width="2" marker-end="url(#arw)"/>
+  <text x="476" y="396" text-anchor="middle" fill="#5eead4" font-family="Segoe UI, system-ui, sans-serif" font-size="12">направление сигнала</text>
+</svg>
