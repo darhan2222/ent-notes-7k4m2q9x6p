@@ -35,7 +35,14 @@
     protocols: "Протоколы",
     addressing: "Адресация",
     security: "Безопасность",
-    programming: "Программирование"
+    programming: "Программирование",
+    mobile: "Мобильные",
+    ai: "ИИ",
+    xr: "VR и AR",
+    modeling3d: "3D-туры",
+    vm: "Виртуальные машины",
+    startups: "Стартапы",
+    crowdfunding: "Краудфандинг"
   };
 
   const topicClasses = {
@@ -46,7 +53,14 @@
     protocols: "a",
     addressing: "b",
     security: "warn",
-    programming: "violet"
+    programming: "violet",
+    mobile: "good",
+    ai: "violet",
+    xr: "accent",
+    modeling3d: "warn",
+    vm: "good",
+    startups: "violet",
+    crowdfunding: "accent"
   };
 
   function optionBody(option) {
