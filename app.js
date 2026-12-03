@@ -42,7 +42,10 @@
     modeling3d: "3D-туры",
     vm: "Виртуальные машины",
     startups: "Стартапы",
-    crowdfunding: "Краудфандинг"
+    crowdfunding: "Краудфандинг",
+    blockchain: "Блокчейн",
+    cloud: "Облачные технологии",
+    itstate: "ИТ в государстве"
   };
 
   const topicClasses = {
@@ -60,7 +63,10 @@
     modeling3d: "warn",
     vm: "good",
     startups: "violet",
-    crowdfunding: "accent"
+    crowdfunding: "accent",
+    blockchain: "good",
+    cloud: "b",
+    itstate: "warn"
   };
 
   function optionBody(option) {
@@ -162,7 +168,7 @@
     { key: "device", label: "Устройство ПК", ids: ["basics", "hardware", "mobile", "software"] },
     { key: "network", label: "Сети", ids: ["networks", "equipment", "transmission", "addressing", "osi"] },
     { key: "security", label: "Безопасность", ids: ["security", "protection"] },
-    { key: "modern", label: "Современные технологии", ids: ["ai", "xr", "modeling3d", "vm", "startups", "crowdfunding"] }
+    { key: "modern", label: "Современные технологии", ids: ["ai", "xr", "modeling3d", "vm", "startups", "crowdfunding", "blockchain", "cloud", "itstate"] }
   ];
   const navGroupBySection = {};
   navGroups.forEach((group) => {

@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" role="img" aria-labelledby="t d">
+  <title id="t">ИТ в государстве: egov.kz и ЭЦП</title>
+  <desc id="d">Гражданин получает государственные услуги через портал egov.kz. Документ подписывается приватным ключом, а проверяется публичным.</desc>
+  <rect x="0" y="0" width="920" height="400" rx="18" fill="#0c1628" stroke="#223258" stroke-width="1.5"/>
+  <text x="28" y="38" fill="#e9eefc" font-family="Segoe UI, system-ui, sans-serif" font-size="19" font-weight="700">ИТ в государстве: egov.kz и ЭЦП</text>
+  <text x="28" y="60" fill="#93a1c2" font-family="Segoe UI, system-ui, sans-serif" font-size="12.5">Государственные услуги онлайн и электронная подпись документа</text>
+
+  <!-- Left: citizen and portal -->
+  <rect x="30" y="84" width="430" height="286" rx="16" fill="#101a31" stroke="#223258"/>
+  <text x="54" y="114" fill="#e9eefc" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="600">Гражданин → портал → услуга</text>
+
+  <!-- person -->
+  <circle cx="96" cy="190" r="20" fill="#16233d" stroke="#c8d2ea" stroke-width="1.6"/>
+  <path d="M64 246 C 70 220, 122 220, 128 246 L 128 258 L 64 258 Z" fill="#16233d" stroke="#c8d2ea" stroke-width="1.6"/>
+  <text x="96" y="282" text-anchor="middle" fill="#93a1c2" font-family="Segoe UI, system-ui, sans-serif" font-size="11.5">гражданин</text>
+
+  <path d="M142 216 L 184 216" stroke="#5eead4" stroke-width="2" stroke-dasharray="5 4"/>
+  <path d="M176 209 L 186 216 L 176 223" fill="none" stroke="#5eead4" stroke-width="2"/>
+
+  <!-- portal -->
+  <rect x="194" y="150" width="110" height="118" rx="10" fill="#0f1828" stroke="#5eead4" stroke-width="1.6"/>
+  <rect x="194" y="150" width="110" height="22" rx="10" fill="#5eead4" fill-opacity="0.14"/>
+  <circle cx="206" cy="161" r="3" fill="#5eead4"/>
+  <circle cx="216" cy="161" r="3" fill="#5eead4"/>
+  <text x="249" y="196" text-anchor="middle" fill="#5eead4" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="700">egov.kz</text>
+  <rect x="208" y="210" width="82" height="12" rx="4" fill="#5eead4" fill-opacity="0.16" stroke="#5eead4" stroke-opacity="0.5"/>
+  <rect x="208" y="230" width="82" height="12" rx="4" fill="#5eead4" fill-opacity="0.16" stroke="#5eead4" stroke-opacity="0.5"/>
+  <text x="249" y="288" text-anchor="middle" fill="#93a1c2" font-family="Segoe UI, system-ui, sans-serif" font-size="11.5">портал услуг</text>
+
+  <path d="M312 216 L 342 216" stroke="#818cf8" stroke-width="2" stroke-dasharray="5 4"/>
+  <path d="M334 209 L 344 216 L 334 223" fill="none" stroke="#818cf8" stroke-width="2"/>
+
+  <!-- services -->
+  <g font-family="Segoe UI, system-ui, sans-serif" font-size="11.5" fill="#e9eefc">
+    <rect x="352" y="150" width="88" height="26" rx="6" fill="#16233d" stroke="#818cf8"/>
+    <text x="396" y="167" text-anchor="middle">справка</text>
+    <rect x="352" y="186" width="88" height="26" rx="6" fill="#16233d" stroke="#818cf8"/>
+    <text x="396" y="203" text-anchor="middle">заявление</text>
+    <rect x="352" y="222" width="88" height="26" rx="6" fill="#16233d" stroke="#818cf8"/>
+    <text x="396" y="239" text-anchor="middle">платёж</text>
+  </g>
+  <text x="396" y="288" text-anchor="middle" fill="#93a1c2" font-family="Segoe UI, system-ui, sans-serif" font-size="11.5">госуслуги</text>
+
+  <!-- Right: signature -->
+  <rect x="480" y="84" width="410" height="286" rx="16" fill="#101a31" stroke="#223258"/>
+  <text x="504" y="114" fill="#e9eefc" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="600">Цифровая подпись документа</text>
+
+  <!-- document -->
+  <rect x="516" y="140" width="150" height="178" rx="8" fill="#0f1828" stroke="#c8d2ea" stroke-width="1.3"/>
+  <rect x="532" y="158" width="90" height="8" rx="4" fill="#93a1c2" fill-opacity="0.55"/>
+  <rect x="532" y="176" width="116" height="6" rx="3" fill="#93a1c2" fill-opacity="0.35"/>
+  <rect x="532" y="190" width="110" height="6" rx="3" fill="#93a1c2" fill-opacity="0.35"/>
+  <rect x="532" y="204" width="116" height="6" rx="3" fill="#93a1c2" fill-opacity="0.35"/>
+  <rect x="532" y="218" width="76" height="6" rx="3" fill="#93a1c2" fill-opacity="0.35"/>
+  <rect x="532" y="258" width="118" height="36" rx="6" fill="#5eead4" fill-opacity="0.12" stroke="#5eead4" stroke-width="1.3"/>
+  <path d="M548 282 C 558 266, 566 292, 576 276 C 584 264, 592 286, 602 274" fill="none" stroke="#5eead4" stroke-width="2"/>
+  <text x="626" y="282" fill="#5eead4" font-family="Segoe UI, system-ui, sans-serif" font-size="11.5">ЭЦП</text>
+
+  <!-- arrows -->
+  <path d="M682 200 L 712 200" stroke="#5eead4" stroke-width="2" stroke-dasharray="5 4"/>
+  <path d="M704 193 L 714 200 L 704 207" fill="none" stroke="#5eead4" stroke-width="2"/>
+  <path d="M682 252 L 712 252" stroke="#818cf8" stroke-width="2" stroke-dasharray="5 4"/>
+  <path d="M704 245 L 714 252 L 704 259" fill="none" stroke="#818cf8" stroke-width="2"/>
+
+  <!-- keys -->
+  <g>
+    <rect x="730" y="170" width="138" height="58" rx="9" fill="#16233d" stroke="#5eead4" stroke-width="1.4"/>
+    <circle cx="756" cy="192" r="9" fill="none" stroke="#5eead4" stroke-width="2"/>
+    <path d="M764 192 L 792 192 L 792 199 L 786 199 L 786 194" fill="none" stroke="#5eead4" stroke-width="2"/>
+    <text x="800" y="190" fill="#5eead4" font-family="Segoe UI, system-ui, sans-serif" font-size="11.5" font-weight="600">приватный</text>
+    <text x="800" y="207" fill="#93a1c2" font-family="Segoe UI, system-ui, sans-serif" font-size="10.5">подписывает</text>
+  </g>
+  <g>
+    <rect x="730" y="238" width="138" height="58" rx="9" fill="#16233d" stroke="#818cf8" stroke-width="1.4"/>
+    <circle cx="756" cy="260" r="9" fill="none" stroke="#818cf8" stroke-width="2"/>
+    <path d="M764 260 L 792 260 L 792 267 L 786 267 L 786 262" fill="none" stroke="#818cf8" stroke-width="2"/>
+    <text x="800" y="258" fill="#a5b4fc" font-family="Segoe UI, system-ui, sans-serif" font-size="11.5" font-weight="600">публичный</text>
+    <text x="800" y="275" fill="#93a1c2" font-family="Segoe UI, system-ui, sans-serif" font-size="10.5">проверяет</text>
+  </g>
+
+  <text x="504" y="350" fill="#93a1c2" font-family="Segoe UI, system-ui, sans-serif" font-size="11.5">Приватный ключ хранится в тайне, публичный можно передавать другим</text>
+</svg>

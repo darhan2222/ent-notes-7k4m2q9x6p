@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" role="img" aria-labelledby="t d">
+  <title id="t">Блокчейн: цепочка связанных блоков</title>
+  <desc id="d">Три блока связаны хэшами: каждый следующий хранит хэш предыдущего. Копия цепочки есть у каждого узла сети.</desc>
+  <rect x="0" y="0" width="920" height="400" rx="18" fill="#0c1628" stroke="#223258" stroke-width="1.5"/>
+  <text x="28" y="38" fill="#e9eefc" font-family="Segoe UI, system-ui, sans-serif" font-size="19" font-weight="700">Блокчейн: цепочка связанных блоков</text>
+  <text x="28" y="60" fill="#93a1c2" font-family="Segoe UI, system-ui, sans-serif" font-size="12.5">Каждый блок хранит хэш предыдущего — поэтому старую запись нельзя незаметно изменить</text>
+
+  <!-- Block 1 -->
+  <g>
+    <rect x="34" y="92" width="248" height="150" rx="14" fill="#101a31" stroke="#223258"/>
+    <rect x="50" y="108" width="62" height="24" rx="7" fill="#5eead4" fill-opacity="0.14" stroke="#5eead4" stroke-width="1.2"/>
+    <text x="81" y="125" text-anchor="middle" fill="#5eead4" font-family="Segoe UI, system-ui, sans-serif" font-size="12" font-weight="700">БЛОК 1</text>
+    <text x="124" y="125" fill="#e9eefc" font-family="Segoe UI, system-ui, sans-serif" font-size="14" font-weight="600">Транзакции</text>
+    <rect x="50" y="146" width="216" height="34" rx="7" fill="#0f1828" stroke="#223258"/>
+    <text x="62" y="168" fill="#93a1c2" font-family="Consolas, monospace" font-size="11.5">prev: 0000…0000</text>
+    <rect x="50" y="190" width="216" height="34" rx="7" fill="#0f1828" stroke="#5eead4" stroke-opacity="0.45"/>
+    <text x="62" y="212" fill="#5eead4" font-family="Consolas, monospace" font-size="11.5">hash: 0xA1F3…</text>
+  </g>
+
+  <path d="M286 167 L326 167" stroke="#5eead4" stroke-width="2" stroke-dasharray="5 4"/>
+  <path d="M318 160 L328 167 L318 174" fill="none" stroke="#5eead4" stroke-width="2"/>
+
+  <!-- Block 2 -->
+  <g>
+    <rect x="336" y="92" width="248" height="150" rx="14" fill="#101a31" stroke="#223258"/>
+    <rect x="352" y="108" width="62" height="24" rx="7" fill="#818cf8" fill-opacity="0.16" stroke="#818cf8" stroke-width="1.2"/>
+    <text x="383" y="125" text-anchor="middle" fill="#a5b4fc" font-family="Segoe UI, system-ui, sans-serif" font-size="12" font-weight="700">БЛОК 2</text>
+    <text x="426" y="125" fill="#e9eefc" font-family="Segoe UI, system-ui, sans-serif" font-size="14" font-weight="600">Транзакции</text>
+    <rect x="352" y="146" width="216" height="34" rx="7" fill="#0f1828" stroke="#818cf8" stroke-opacity="0.55"/>
+    <text x="364" y="168" fill="#a5b4fc" font-family="Consolas, monospace" font-size="11.5">prev: 0xA1F3…</text>
+    <rect x="352" y="190" width="216" height="34" rx="7" fill="#0f1828" stroke="#818cf8" stroke-opacity="0.55"/>
+    <text x="364" y="212" fill="#a5b4fc" font-family="Consolas, monospace" font-size="11.5">hash: 0xB7C2…</text>
+  </g>
+
+  <path d="M588 167 L628 167" stroke="#818cf8" stroke-width="2" stroke-dasharray="5 4"/>
+  <path d="M620 160 L630 167 L620 174" fill="none" stroke="#818cf8" stroke-width="2"/>
+
+  <!-- Block 3 -->
+  <g>
+    <rect x="638" y="92" width="248" height="150" rx="14" fill="#101a31" stroke="#223258"/>
+    <rect x="654" y="108" width="62" height="24" rx="7" fill="#fbbf24" fill-opacity="0.16" stroke="#fbbf24" stroke-width="1.2"/>
+    <text x="685" y="125" text-anchor="middle" fill="#fbbf24" font-family="Segoe UI, system-ui, sans-serif" font-size="12" font-weight="700">БЛОК 3</text>
+    <text x="728" y="125" fill="#e9eefc" font-family="Segoe UI, system-ui, sans-serif" font-size="14" font-weight="600">Транзакции</text>
+    <rect x="654" y="146" width="216" height="34" rx="7" fill="#0f1828" stroke="#fbbf24" stroke-opacity="0.55"/>
+    <text x="666" y="168" fill="#fbbf24" font-family="Consolas, monospace" font-size="11.5">prev: 0xB7C2…</text>
+    <rect x="654" y="190" width="216" height="34" rx="7" fill="#0f1828" stroke="#fbbf24" stroke-opacity="0.55"/>
+    <text x="666" y="212" fill="#fbbf24" font-family="Consolas, monospace" font-size="11.5">hash: 0xC3D9…</text>
+  </g>
+
+  <!-- Nodes -->
+  <rect x="34" y="268" width="852" height="106" rx="14" fill="#101a31" stroke="#223258"/>
+  <text x="54" y="292" fill="#e9eefc" font-family="Segoe UI, system-ui, sans-serif" font-size="14" font-weight="600">Копия цепочки хранится у каждого узла сети</text>
+  <g font-family="Segoe UI, system-ui, sans-serif" font-size="11.5" fill="#93a1c2">
+    <g>
+      <circle cx="92" cy="335" r="17" fill="#0f1828" stroke="#5eead4" stroke-width="1.5"/>
+      <path d="M85 335 L89 339 L99 329" fill="none" stroke="#5eead4" stroke-width="2"/>
+      <text x="92" y="366" text-anchor="middle">Узел 1</text>
+    </g>
+    <g>
+      <circle cx="292" cy="335" r="17" fill="#0f1828" stroke="#818cf8" stroke-width="1.5"/>
+      <path d="M285 335 L289 339 L299 329" fill="none" stroke="#818cf8" stroke-width="2"/>
+      <text x="292" y="366" text-anchor="middle">Узел 2</text>
+    </g>
+    <g>
+      <circle cx="492" cy="335" r="17" fill="#0f1828" stroke="#fbbf24" stroke-width="1.5"/>
+      <path d="M485 335 L489 339 L499 329" fill="none" stroke="#fbbf24" stroke-width="2"/>
+      <text x="492" y="366" text-anchor="middle">Узел 3</text>
+    </g>
+    <g>
+      <circle cx="692" cy="335" r="17" fill="#0f1828" stroke="#34d399" stroke-width="1.5"/>
+      <path d="M685 335 L689 339 L699 329" fill="none" stroke="#34d399" stroke-width="2"/>
+      <text x="692" y="366" text-anchor="middle">Узел 4</text>
+    </g>
+    <text x="760" y="305" fill="#93a1c2" font-size="12">Нет единого</text>
+    <text x="760" y="323" fill="#93a1c2" font-size="12">центрального</text>
+    <text x="760" y="341" fill="#93a1c2" font-size="12">сервера</text>
+  </g>
+</svg>
